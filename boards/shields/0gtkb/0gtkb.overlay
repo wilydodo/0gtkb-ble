@@ -1,14 +1,16 @@
 #include <dt-bindings/zmk/matrix_transform.h>
 #include <physical_layouts.dtsi>
 
-/*[zmk에서의최대값]：100＝x：510000
-현재: 474300*/
+/*기본값: 100
+만약 배터리 완충시 값이 100보다 작을 경우 위 값을 해당 배터리 %로 바꾸기*/
+#define battery 100
+
 &vbatt {
     compatible = "zmk,battery-voltage-divider";
     io-channels = <&adc 7>;
     power-gpios = <&gpio0 14 (GPIO_OPEN_DRAIN | GPIO_ACTIVE_LOW)>;
-    output-ohms = <474300>;
-    full-ohms = <(1000000 + 474300)>;
+    output-ohms = <(battery*510000/100)>;
+    full-ohms = <(1000000 + battery*510000/100)>;
 };
 
 / {
