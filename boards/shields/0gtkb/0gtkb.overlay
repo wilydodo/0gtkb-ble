@@ -7,6 +7,17 @@ chosen {
     zmk,physical-layout = &physical_layout0;
 };
 
+
+/*[zmk에서의최대값]：100＝x：510000
+현재: 474300*/
+&vbatt {
+    compatible = "zmk,battery-voltage-divider";
+    io-channels = <&adc 7>;
+    power-gpios = <&gpio0 14 (GPIO_OPEN_DRAIN | GPIO_ACTIVE_LOW)>;
+    output-ohms = <474300>;
+    full-ohms = <(1000000 + 474300)>;
+};
+
 kscan0: kscan {
     compatible = "zmk,kscan-gpio-matrix";
     diode-direction = "col2row";
