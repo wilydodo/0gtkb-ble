@@ -104,11 +104,11 @@ kscan0: kscan {
         &key_physical_attrs 125 100  975 200 0 0 0
         &key_physical_attrs 100 100 1100 200 0 0 0
 
-        /* Row 4: Ctrl, GUI, Alt, Space, and remaining positions */
+        /* Row 4: Hyper, Meta, Super, Space cluster, Meta, Super */
         &key_physical_attrs 125 100    0 300 0 0 0
         &key_physical_attrs 100 100  125 300 0 0 0
         &key_physical_attrs 100 100  225 300 0 0 0
-        &key_physical_attrs 250 100  325 300 0 0 0
+        &key_physical_attrs 200 100  325 300 0 0 0
         &key_physical_attrs 100 100  575 300 0 0 0
         &key_physical_attrs 200 100  675 300 0 0 0
         &key_physical_attrs 100 100  875 300 0 0 0
