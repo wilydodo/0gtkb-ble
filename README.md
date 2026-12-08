@@ -1,4 +1,5 @@
-<img width="654" height="228" alt="image" src="https://github.com/user-attachments/assets/df7f3c21-d781-421f-8c76-e393697660f8" />
+<img width="668" height="231" alt="image" src="https://github.com/user-attachments/assets/903d5aec-6935-412d-89fe-1cf681e244b7" />
+
 
 This is wireless version of my handwired keyboard.
 I made it with my friend, yotcv.
