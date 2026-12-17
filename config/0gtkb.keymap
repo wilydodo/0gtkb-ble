@@ -30,10 +30,10 @@
 
         numpad {
             bindings = <
-&kt KP_NUMLOCK  &none  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp STAR    &kp SLASH     &none  &none          &none    &none  &none
-&none           &none  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp MINUS   &none         &none  &kp SEMICOLON  &kp SQT  &none
-&none           &none  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp PLUS    &none         &none  &none          &none    &none
-&none           &none  &none            &kp KP_NUMBER_0                   &kp KP_DOT  &kp KP_ENTER         &none          &none    &none
+&kt KP_NUMLOCK  &none  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp STAR    &kp SLASH     &none  &none          &none       &none  &none
+&none           &none  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp MINUS   &none         &none  &kp SEMICOLON  &kp SQT     &none
+&kp LSHFT       &none  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp PLUS    &none         &none  &none          &kp RSHIFT  &none
+&none           &none  &none            &kp KP_NUMBER_0                   &kp KP_DOT  &kp KP_ENTER         &none          &none       &none
             >;
         };
 
