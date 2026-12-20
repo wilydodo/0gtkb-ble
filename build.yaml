@@ -1,9 +1,6 @@
-
 include:
   - board: nice_nano//zmk
-    shield: 0gtkb
-#    snippet: studio-rpc-usb-uart
-#    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    shield: reviung41
     
   - board: nice_nano//zmk
     shield: settings_reset
